@@ -5,7 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description"
-        content="Curriculum Vitae of Dvir Yogev - Post-Doctoral Researcher at UC Berkeley's Criminal Law & Justice Center.">
+        content="Curriculum Vitae of Dvir Yogev, Ph.D. — Post-Doctoral Researcher at UC Berkeley Law's Criminal Law & Justice Center.">
     <title>CV | Dvir Yogev, Ph.D.</title>
 
     <!-- Fonts -->
@@ -17,7 +17,7 @@
     <link rel="stylesheet" href="css/style.css">
     <style>
         .page-hero {
-            padding: 160px 0 80px;
+            padding: 140px 0 68px;
             background: linear-gradient(135deg, var(--primary-dark) 0%, var(--primary-medium) 100%);
         }
 
@@ -26,12 +26,14 @@
         }
 
         .page-hero p {
-            color: var(--text-muted);
-            max-width: 600px;
+            color: var(--text-muted-light);
+            max-width: 620px;
+            margin-bottom: 0;
         }
 
         .cv-page {
             padding: var(--space-lg) 0;
+            background: var(--bg-light);
         }
 
         .cv-download {
@@ -40,91 +42,96 @@
         }
 
         .cv-section {
-            margin-bottom: var(--space-lg);
+            margin-bottom: 3.25rem;
         }
 
         .cv-section h3 {
             color: var(--primary-dark);
-            margin-bottom: var(--space-md);
+            margin-bottom: 1.5rem;
             padding-bottom: var(--space-xs);
             border-bottom: 2px solid var(--berkeley-gold);
-            display: flex;
-            align-items: center;
-            gap: var(--space-xs);
         }
 
         .timeline {
             position: relative;
-            padding-left: var(--space-md);
+            padding-left: 1.5rem;
         }
 
         .timeline::before {
             content: '';
             position: absolute;
             left: 0;
-            top: 0;
-            bottom: 0;
+            top: 4px;
+            bottom: 4px;
             width: 2px;
-            background: linear-gradient(to bottom, var(--berkeley-blue), var(--berkeley-gold));
+            background: var(--border-subtle);
         }
 
         .timeline-item {
             position: relative;
-            padding-bottom: var(--space-md);
-            padding-left: var(--space-md);
+            padding-bottom: 1.5rem;
+            padding-left: 1rem;
+        }
+
+        .timeline-item:last-child {
+            padding-bottom: 0;
         }
 
         .timeline-item::before {
             content: '';
             position: absolute;
-            left: -5px;
-            top: 6px;
-            width: 12px;
-            height: 12px;
+            left: -1.85rem;
+            top: 7px;
+            width: 10px;
+            height: 10px;
             border-radius: 50%;
             background: var(--berkeley-blue);
             border: 2px solid var(--bg-light);
         }
 
         .timeline-item .date {
+            display: block;
             color: var(--berkeley-blue);
             font-weight: 600;
-            font-size: 0.9rem;
-            margin-bottom: 4px;
+            font-size: 0.85rem;
+            margin-bottom: 3px;
         }
 
         .timeline-item h4 {
             color: var(--primary-dark);
-            margin-bottom: 4px;
+            margin-bottom: 3px;
         }
 
         .timeline-item .institution {
             color: var(--text-muted);
             font-size: 0.95rem;
+            margin-bottom: 4px;
         }
 
         .timeline-item .details {
-            color: var(--text-muted);
-            font-size: 0.9rem;
-            margin-top: var(--space-xs);
+            color: var(--text-dark);
+            font-size: 0.93rem;
+            margin-bottom: 0;
+            line-height: 1.65;
         }
 
         .skills-list {
             display: grid;
             grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-            gap: var(--space-md);
+            gap: 1.25rem;
         }
 
         .skill-group {
             background: var(--bg-off-white);
-            padding: var(--space-md);
+            padding: 1.4rem 1.5rem;
             border-radius: 12px;
+            border: 1px solid var(--border-subtle);
         }
 
         .skill-group h4 {
             color: var(--primary-dark);
-            margin-bottom: var(--space-sm);
-            font-size: 1rem;
+            margin-bottom: 0.75rem;
+            font-size: 0.98rem;
         }
 
         .skill-group ul {
@@ -134,60 +141,66 @@
         }
 
         .skill-group li {
-            padding: 4px 0;
+            padding: 3px 0;
             color: var(--text-dark);
-            font-size: 0.95rem;
+            font-size: 0.93rem;
         }
 
         .awards-grid {
             display: grid;
             grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-            gap: var(--space-md);
+            gap: 1rem;
         }
 
         .award-card {
             background: var(--bg-off-white);
-            padding: var(--space-md);
-            border-radius: 12px;
-            border-left: 4px solid var(--berkeley-gold);
+            padding: 1.15rem 1.35rem;
+            border-radius: 10px;
+            border: 1px solid var(--border-subtle);
+            border-left: 3px solid var(--berkeley-gold);
         }
 
         .award-card h4 {
             color: var(--primary-dark);
-            font-size: 1rem;
-            margin-bottom: 4px;
+            font-size: 0.96rem;
+            font-weight: 600;
+            margin-bottom: 2px;
         }
 
-        .award-card .amount {
-            color: var(--berkeley-blue);
-            font-weight: 600;
+        .award-card .meta {
+            color: var(--text-muted);
+            font-size: 0.85rem;
         }
 
         .initiatives-list {
             display: flex;
             flex-direction: column;
-            gap: var(--space-md);
+            gap: 1.15rem;
         }
 
         .initiative-card {
             background: var(--bg-off-white);
-            padding: var(--space-md);
+            padding: 1.5rem;
             border-radius: 12px;
+            border: 1px solid var(--border-subtle);
         }
 
         .initiative-card h4 {
             color: var(--primary-dark);
-            margin-bottom: var(--space-xs);
+            margin-bottom: 0.45rem;
         }
 
         .initiative-card .date {
+            display: block;
             color: var(--berkeley-blue);
-            font-size: 0.85rem;
+            font-size: 0.84rem;
             font-weight: 600;
-            margin-bottom: var(--space-xs);
+            margin-bottom: 0.35rem;
         }
 
         .initiative-card p {
+            color: var(--text-dark);
+            font-size: 0.94rem;
             margin-bottom: 0;
         }
     </style>
@@ -200,12 +213,13 @@
             <a href="index.html" class="nav-logo">Dvir Yogev</a>
             <ul class="nav-links">
                 <li><a href="index.html#about">About</a></li>
-                <li><a href="index.html#research">Research</a></li>
+                <li><a href="index.html#applied">AI &amp; Policy</a></li>
+                <li><a href="index.html#methods">Methods</a></li>
                 <li><a href="publications.html">Publications</a></li>
                 <li><a href="cv.html">CV</a></li>
                 <li><a href="index.html#contact">Contact</a></li>
             </ul>
-            <div class="nav-toggle">
+            <div class="nav-toggle" aria-label="Toggle navigation">
                 <span></span>
                 <span></span>
                 <span></span>
@@ -217,7 +231,7 @@
     <section class="page-hero">
         <div class="container">
             <h1>Curriculum Vitae</h1>
-            <p>A summary of my academic journey, research experience, and professional development.</p>
+            <p>Appointments, applied initiatives, education, research methods, grants, and teaching.</p>
         </div>
     </section>
 
@@ -227,254 +241,219 @@
 
             <!-- Download Button -->
             <div class="cv-download">
-                <a href="assets/CV.pdf" class="btn btn-primary" target="_blank">📄 Download Full CV (PDF)</a>
+                <a href="assets/CV.pdf" class="btn btn-primary" target="_blank">Download Full Academic CV (PDF)</a>
             </div>
 
-            <!-- Academic Appointments -->
+            <!-- Appointments & Experience -->
             <div class="cv-section">
-                <h3>🎓 Academic Appointments</h3>
+                <h3>Appointments &amp; Experience</h3>
                 <div class="timeline">
                     <div class="timeline-item">
                         <span class="date">2024 – Present</span>
                         <h4>Post-Doctoral Researcher</h4>
-                        <p class="institution">The Criminal Law & Justice Center, UC Berkeley</p>
+                        <p class="institution">Criminal Law &amp; Justice Center (CLJC), UC Berkeley Law</p>
+                        <p class="details">
+                            Independent empirical research on AI governance, political behavior, and criminal justice;
+                            statistical analysis and expert court declaration for California Racial Justice Act
+                            litigation (2026); building pipelines to convert handwritten prison notes into a structured
+                            SQL database and Python/Claude API coding and validation across 2,665 legal policy documents
+                            from 41 counties.
+                        </p>
+                    </div>
+                    <div class="timeline-item">
+                        <span class="date">2019 – 2024</span>
+                        <h4>Doctoral Researcher &amp; Graduate Student Instructor</h4>
+                        <p class="institution">University of California, Berkeley</p>
+                        <p class="details">
+                            Graduate Fellow at Berkeley Empirical Legal Studies and Stanford Center for American
+                            Democracy; taught graduate <em>Quantitative Approaches to Law &amp; Social Science</em> (2
+                            terms) and <em>Supreme Court and Public Policy</em> (4 terms).
+                        </p>
+                    </div>
+                    <div class="timeline-item">
+                        <span class="date">2017 – 2018</span>
+                        <h4>Legal Clerk (Articling)</h4>
+                        <p class="institution">Office of the National Public Defender, Israel</p>
+                        <p class="details">
+                            Worked on Supreme Court litigation and staffed national policy committees on non-punitive
+                            alternatives to incarceration and sex-work policy.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Applied Initiatives & Leadership -->
+            <div class="cv-section">
+                <h3>Initiatives &amp; Leadership</h3>
+                <div class="initiatives-list">
+                    <div class="initiative-card">
+                        <span class="date">2024 – Present</span>
+                        <h4><a href="https://www.law.berkeley.edu/research/criminal-law-and-justice-center/our-work/ai-for-public-defenders/" target="_blank">AI for Defense Lawyers Portal &#8599;</a></h4>
+                        <p>Created and maintain Berkeley Law's AI adoption portal and <em>Defenders meet AI</em> webinar
+                            series advising public defender offices on AI tool evaluation, workflow integration, and
+                            institutional risk.</p>
+                    </div>
+                    <div class="initiative-card">
+                        <span class="date">2024 – Present</span>
+                        <h4><a href="https://www.law.berkeley.edu/research/criminal-law-and-justice-center/our-work/berq-j-workshop/" target="_blank">Berkeley Empirical Research in Quantitative Justice (BERQ-J) &#8599;</a></h4>
+                        <p>Founded and direct a cross-campus quantitative justice workshop spanning five UC Berkeley
+                            schools (political science, sociology, public policy, Haas, and Berkeley Law) alongside a
+                            graduate small-grants and mentoring program.</p>
+                    </div>
+                    <div class="initiative-card">
+                        <span class="date">2024 – Present</span>
+                        <h4>CLJC Policy Short Reports Series (Sole Lead)</h4>
+                        <p>Founded and drive the center's rapid-turnaround policy-brief series—scoping empirical
+                            questions, supervising five research interns, and publishing briefs on topics such as
+                            California Prop 36, zero-bail, resentencing, juvenile detention, jail visitation, LA
+                            sentencing disparities, housing for formerly incarcerated people, and police drones.</p>
                     </div>
                 </div>
             </div>
 
             <!-- Education -->
             <div class="cv-section">
-                <h3>📚 Education</h3>
+                <h3>Education</h3>
                 <div class="timeline">
                     <div class="timeline-item">
                         <span class="date">2019 – 2024</span>
                         <h4>Ph.D., Jurisprudence and Social Policy</h4>
                         <p class="institution">University of California, Berkeley</p>
                         <p class="details">
-                            Dissertation: "Criminal Justice Reform: Voting, Policing, and Public Attitudes"<br>
-                            Committee: Jonathan Simon (Chair), Rebecca Goldstein, Gabriel Lenz<br>
-                            Graduate Fellow, Berkeley Empirical Legal Studies<br>
-                            Graduate Fellow, Center for American Democracy, Stanford
+                            Dissertation: <em>Criminal Justice Reform: Voting, Policing, and Public Attitudes</em><br>
+                            Committee: Jonathan Simon (Chair), Rebecca Goldstein, Gabriel Lenz
                         </p>
                     </div>
                     <div class="timeline-item">
                         <span class="date">2018 – 2019</span>
                         <h4>LL.M., Thesis Track</h4>
                         <p class="institution">University of California, Berkeley</p>
-                        <p class="details">Dean's List at Berkeley Law (top 10% of LL.M. class)</p>
+                        <p class="details">Dean's List (Top 10%); Outstanding Thesis Scholarship</p>
                     </div>
                     <div class="timeline-item">
                         <span class="date">2012 – 2016</span>
-                        <h4>LL.B. and B.A. in Linguistics</h4>
+                        <h4>LL.B. &amp; B.A. in Linguistics</h4>
                         <p class="institution">Tel Aviv University</p>
                         <p class="details">Joint Program in Law and Humanities (Full Tuition)</p>
                     </div>
-                </div>
-            </div>
-
-            <!-- Professional Experience -->
-            <div class="cv-section">
-                <h3>⚖️ Professional Experience</h3>
-                <div class="timeline">
-                    <div class="timeline-item">
-                        <span class="date">2017 – 2018</span>
-                        <h4>Legal Clerk (Articling)</h4>
-                        <p class="institution">Office of the National Public Defender, Israel</p>
-                        <p class="details">Worked on Supreme Court litigation; staffed national policy committees on
-                            non-punitive alternatives to incarceration and on sex-work policy.</p>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Research Initiatives -->
-            <div class="cv-section">
-                <h3>🔬 Research Initiatives</h3>
-                <div class="initiatives-list">
-                    <div class="initiative-card">
-                        <span class="date">2024 – Present</span>
-                        <h4><a href="https://www.law.berkeley.edu/research/criminal-law-and-justice-center/our-work/ai-for-public-defenders/" target="_blank">AI for Defense Lawyers Portal</a></h4>
-                        <p>Created and maintain a comprehensive resource for public defenders on AI adoption, featuring
-                            tool evaluations, implementation case studies, and ethical guidelines. Leading a webinar
-                            series, "Defenders meet AI."</p>
-                    </div>
-                    <div class="initiative-card">
-                        <span class="date">2024 – Present</span>
-                        <h4><a href="https://www.law.berkeley.edu/research/criminal-law-and-justice-center/our-work/berq-j-workshop/" target="_blank">Berkeley Empirical Research in Quantitative Justice (BERQ-J)</a></h4>
-                        <p>Founded and direct interdisciplinary workshop series for quantitative criminal justice
-                            research at UC Berkeley. Administer small grants program ($1,000–$2,000) supporting graduate
-                            student research.</p>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Mentoring & Advising -->
-            <div class="cv-section">
-                <h3>🧭 Mentoring &amp; Advising</h3>
-                <div class="initiatives-list">
-                    <div class="initiative-card">
-                        <span class="date">2024 – Present</span>
-                        <h4>CLJC Research Interns — Short Reports Series</h4>
-                        <p>Supervised five research interns to date, co-authoring empirical policy briefs on California
-                            criminal justice: housing for formerly incarcerated people, zero-bail policy, juvenile
-                            detention, jail visitation, resentencing, racial disparities in Los Angeles punishment, and
-                            police drone policy.</p>
-                    </div>
-                    <div class="initiative-card">
-                        <span class="date">2024 – Present</span>
-                        <h4>BERQ-J Graduate Small-Grants Program</h4>
-                        <p>Mentor graduate small-grant recipients (two awards to date, in public policy and economics)
-                            from research design through workshop presentation. Convened eight workshop sessions in the
-                            first year, with presenters from political science, sociology, public policy, Haas, and
-                            Berkeley Law.</p>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Skills -->
-            <div class="cv-section">
-                <h3>💻 Technical Skills</h3>
-                <div class="skills-list">
-                    <div class="skill-group">
-                        <h4>Statistical Software</h4>
-                        <ul>
-                            <li>R</li>
-                            <li>STATA</li>
-                            <li>Python</li>
-                        </ul>
-                    </div>
-                    <div class="skill-group">
-                        <h4>Programming</h4>
-                        <ul>
-                            <li>Python</li>
-                            <li>SQL</li>
-                            <li>LaTeX</li>
-                        </ul>
-                    </div>
-                    <div class="skill-group">
-                        <h4>Methods</h4>
-                        <ul>
-                            <li>Causal Inference</li>
-                            <li>Experimental Design</li>
-                            <li>Survey Methods</li>
-                            <li>Text Analysis & NLP</li>
-                            <li>Machine Learning</li>
-                        </ul>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Selected Awards -->
-            <div class="cv-section">
-                <h3>🏆 Awards, Grants &amp; Fellowships</h3>
-                <div class="awards-grid">
-                    <div class="award-card">
-                        <h4>Berkeley LLM Outstanding Thesis Scholarship</h4>
-                        <span class="amount">$10,000</span>
-                    </div>
-                    <div class="award-card">
-                        <h4>Berkeley Law, Economics, and Politics Center Research Fellowship</h4>
-                        <span class="amount">$7,000</span>
-                    </div>
-                    <div class="award-card">
-                        <h4>Politics, Philosophy, and Law (PPL) Graduate Fellow</h4>
-                        <span class="amount">$6,500</span>
-                    </div>
-                    <div class="award-card">
-                        <h4>CSLS Independent Summer Research Fellowship</h4>
-                        <span class="amount">$3,000</span>
-                    </div>
-                    <div class="award-card">
-                        <h4>William K. Coblentz Civil Rights Endowment Fellowship</h4>
-                        <span class="amount">$2,500</span>
-                    </div>
-                    <div class="award-card">
-                        <h4>Berkeley Center for the Study of American Democracy (CSAD) Grant</h4>
-                        <span class="amount">$2,200</span>
-                    </div>
-                    <div class="award-card">
-                        <h4>Stanford Center for American Democracy (SCAD) Fellowship</h4>
-                        <span class="amount">$2,000</span>
-                    </div>
-                    <div class="award-card">
-                        <h4>UC Berkeley Empirical Legal Studies Award</h4>
-                        <span class="amount">$2,000</span>
-                    </div>
-                    <div class="award-card">
-                        <h4>ICPSR Summer Institute in Survey Research Techniques Fellowship</h4>
-                        <span class="amount">$1,800</span>
-                    </div>
-                    <div class="award-card">
-                        <h4>UC Berkeley CSLS Graduate Student Paper Prize</h4>
-                        <span class="amount">$1,000</span>
-                    </div>
-                    <div class="award-card">
-                        <h4>Citrin Center Graduate Student Research Award</h4>
-                        <span class="amount">$1,000</span>
-                    </div>
-                    <div class="award-card">
-                        <h4>Collaborative Midterm Survey NYC Data Launch &amp; Hackathon Grant</h4>
-                        <span class="amount">$1,000</span>
-                    </div>
-                    <div class="award-card">
-                        <h4>Western Society of Criminology, Miki Vohryzek-Bolden Paper Award</h4>
-                        <span class="amount">2021</span>
-                    </div>
-                    <div class="award-card">
-                        <h4>Selznick/Multi-Year Fellowship, UC Berkeley</h4>
-                        <span class="amount">2019 – 2025</span>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Teaching -->
-            <div class="cv-section">
-                <h3>👨‍🏫 Teaching Experience</h3>
-                <div class="timeline">
-                    <div class="timeline-item">
-                        <span class="date">2020 – 2023</span>
-                        <h4>Graduate Student Instructor</h4>
-                        <p class="institution">UC Berkeley</p>
-                        <p class="details">
-                            • Quantitative Approaches to Law & Social Science (Graduate, Fall 2022, Fall 2023)<br>
-                            • Supreme Court and Public Policy (Fall 2020, Spring 2021, Fall 2021, Spring 2022)
-                        </p>
-                    </div>
-                    <div class="timeline-item">
-                        <span class="date">2015 – 2016</span>
-                        <h4>Teaching Assistant</h4>
-                        <p class="institution">Tel Aviv University</p>
-                        <p class="details">
-                            Politics, Economics & Culture • Evidence Law • Legal Theory • Family Law
-                        </p>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Methods Training -->
-            <div class="cv-section">
-                <h3>📈 Methods Training</h3>
-                <div class="timeline">
                     <div class="timeline-item">
                         <span class="date">2021</span>
                         <h4>ICPSR Summer Institute in Survey Research Techniques</h4>
                         <p class="institution">University of Michigan</p>
                     </div>
-                    <div class="timeline-item">
-                        <span class="date">2019 – 2024</span>
-                        <h4>Graduate Coursework in Quantitative Methods</h4>
-                        <p class="institution">UC Berkeley</p>
-                        <p class="details">Causal Inference, Experimental Design, Machine Learning, Text Analysis,
-                            Survey Methods</p>
+                </div>
+            </div>
+
+            <!-- Research Methods & Technical Skills -->
+            <div class="cv-section">
+                <h3>Research Methods &amp; Technical Skills</h3>
+                <div class="skills-list">
+                    <div class="skill-group">
+                        <h4>Experimental &amp; Causal Design</h4>
+                        <ul>
+                            <li>Randomized Survey &amp; Conjoint Experiments</li>
+                            <li>Regression Discontinuity</li>
+                            <li>Synthetic Control &amp; Difference-in-Differences</li>
+                            <li>Power, Placebo &amp; Equivalence (TOST) Testing</li>
+                        </ul>
+                    </div>
+                    <div class="skill-group">
+                        <h4>Measurement &amp; Text Analysis</h4>
+                        <ul>
+                            <li>LLM-Assisted Text Coding &amp; Validation</li>
+                            <li>Corpus NLP &amp; Text Classification</li>
+                            <li>Inter-Rater Agreement &amp; Construct Validity</li>
+                            <li>Survey Methodology</li>
+                        </ul>
+                    </div>
+                    <div class="skill-group">
+                        <h4>Computation &amp; Data</h4>
+                        <ul>
+                            <li>R (tidyverse, estimatr, rdrobust, quanteda)</li>
+                            <li>Python (pandas, statsmodels, Claude API)</li>
+                            <li>SQL &amp; STATA</li>
+                            <li>Git &amp; LaTeX</li>
+                        </ul>
                     </div>
                 </div>
             </div>
 
-            <!-- Professional Service -->
+            <!-- Selected Grants, Fellowships & Paper Prizes -->
             <div class="cv-section">
-                <h3>🤝 Professional Service</h3>
+                <h3>Grants, Fellowships &amp; Awards</h3>
+                <div class="awards-grid">
+                    <div class="award-card">
+                        <h4>Selznick Multi-Year Fellowship</h4>
+                        <span class="meta">UC Berkeley · 2019 – 2025</span>
+                    </div>
+                    <div class="award-card">
+                        <h4>UC Berkeley CSLS Graduate Student Paper Prize</h4>
+                        <span class="meta">2023</span>
+                    </div>
+                    <div class="award-card">
+                        <h4>Miki Vohryzek-Bolden Paper Award</h4>
+                        <span class="meta">Western Society of Criminology · 2021</span>
+                    </div>
+                    <div class="award-card">
+                        <h4>Berkeley LL.M. Outstanding Thesis Scholarship</h4>
+                        <span class="meta">UC Berkeley Law</span>
+                    </div>
+                    <div class="award-card">
+                        <h4>Berkeley Law, Economics, and Politics Center Research Fellowship</h4>
+                        <span class="meta">Competitive Research Grant</span>
+                    </div>
+                    <div class="award-card">
+                        <h4>Politics, Philosophy, and Law (PPL) Graduate Fellowship</h4>
+                        <span class="meta">UC Berkeley</span>
+                    </div>
+                    <div class="award-card">
+                        <h4>Stanford Center for American Democracy (CAD) Fellowship</h4>
+                        <span class="meta">Stanford University</span>
+                    </div>
+                    <div class="award-card">
+                        <h4>Berkeley Center for the Study of American Democracy (CSAD) Grant</h4>
+                        <span class="meta">UC Berkeley</span>
+                    </div>
+                    <div class="award-card">
+                        <h4>CSLS Independent Summer Research Fellowship</h4>
+                        <span class="meta">UC Berkeley</span>
+                    </div>
+                    <div class="award-card">
+                        <h4>William K. Coblentz Civil Rights Endowment Fellowship</h4>
+                        <span class="meta">UC Berkeley Law</span>
+                    </div>
+                    <div class="award-card">
+                        <h4>UC Berkeley Empirical Legal Studies Award</h4>
+                        <span class="meta">UC Berkeley Law</span>
+                    </div>
+                    <div class="award-card">
+                        <h4>ICPSR Summer Institute Fellowship</h4>
+                        <span class="meta">University of Michigan</span>
+                    </div>
+                    <div class="award-card">
+                        <h4>Citrin Center Graduate Student Research Award</h4>
+                        <span class="meta">UC Berkeley</span>
+                    </div>
+                    <div class="award-card">
+                        <h4>Collaborative Midterm Survey Data Launch &amp; Hackathon Grant</h4>
+                        <span class="meta">Research Grant</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Teaching & Peer Review -->
+            <div class="cv-section">
+                <h3>Teaching &amp; Professional Service</h3>
                 <div class="skills-list">
                     <div class="skill-group">
-                        <h4>Journal Reviewer</h4>
+                        <h4>UC Berkeley Teaching</h4>
+                        <ul>
+                            <li>Quantitative Approaches to Law &amp; Social Science (Graduate, 2 terms)</li>
+                            <li>Supreme Court and Public Policy (4 terms)</li>
+                        </ul>
+                    </div>
+                    <div class="skill-group">
+                        <h4>Journal Peer Review</h4>
                         <ul>
                             <li>Journal of Politics</li>
                             <li>Public Opinion Quarterly</li>
@@ -483,18 +462,11 @@
                         </ul>
                     </div>
                     <div class="skill-group">
-                        <h4>Public Service</h4>
+                        <h4>Public Service &amp; Advising</h4>
                         <ul>
-                            <li>Statistical analysis and court declaration in support of California Racial Justice Act
-                                litigation (2026)</li>
+                            <li>Statistical analysis &amp; expert court declaration, CA Racial Justice Act litigation (2026)</li>
                             <li>Advisor to public defender offices on AI adoption</li>
-                        </ul>
-                    </div>
-                    <div class="skill-group">
-                        <h4>Professional Memberships</h4>
-                        <ul>
-                            <li>American Political Science Association</li>
-                            <li>Law and Society Association</li>
+                            <li>APSA &amp; Law and Society Association</li>
                         </ul>
                     </div>
                 </div>
@@ -506,7 +478,7 @@
     <!-- Footer -->
     <footer class="footer">
         <div class="container">
-            <p>© 2026 Dvir Yogev. Built with care.</p>
+            <p>&copy; 2026 Dvir Yogev</p>
         </div>
     </footer>
 
